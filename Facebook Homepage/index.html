@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook - Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top py-1 shadow-sm">
+        <div class="container-fluid px-3">
+            <div class="d-flex align-items-center flex-grow-1">
+                <i class="fab fa-facebook text-primary fs-1 me-2"></i>
+                <div class="search-box d-none d-md-flex">
+                    <i class="fas fa-search text-muted"></i>
+                    <input type="text" placeholder="Search Facebook" class="border-0 bg-transparent ms-2">
+                </div>
+            </div>
+
+            <div class="nav-center d-none d-lg-flex flex-grow-1 justify-content-center">
+                <a href="#" class="nav-link active"><i class="fas fa-home"></i></a>
+                <a href="#" class="nav-link"><i class="fas fa-users"></i></a>
+                <a href="#" class="nav-link"><i class="fas fa-video"></i></a>
+                <a href="#" class="nav-link"><i class="fas fa-store"></i></a>
+            </div>
+
+            <div class="d-flex align-items-center justify-content-end flex-grow-1">
+                <div class="nav-right-btn"><i class="fab fa-facebook-messenger"></i></div>
+                <div class="nav-right-btn"><i class="fas fa-bell"></i></div>
+                <img src="image.jpg" class="rounded-circle border ms-2 user-avatar" width="40" height="40">
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid bg-light">
+        <div class="row pt-3 justify-content-center">
+
+            <div class="col-lg-3 d-none d-lg-block sticky-sidebar">
+                <div class="sidebar-item">
+                    <img src="image.jpg" class="rounded-circle me-3 user-avatar" width="36" height="36">
+                    <span class="fw-bold">Your Profile</span>
+                </div>
+                <div class="sidebar-item"><i class="fas fa-user-friends text-info me-3 fs-5"></i><span>Friends</span>
+                </div>
+                <div class="sidebar-item"><i class="fas fa-clock text-primary me-3 fs-5"></i><span>Memories</span></div>
+                <div class="sidebar-item"><i class="fas fa-bookmark text-purple me-3 fs-5"></i><span>Saved</span></div>
+                <div class="sidebar-item"><i class="fas fa-flag text-orange me-3 fs-5"></i><span>Pages</span></div>
+                <hr>
+            </div>
+
+            <div class="col-12 col-md-8 col-lg-5">
+
+                <div class="d-flex gap-2 mb-4">
+                    <div class="story-card create-story"
+                        style="background-image: linear-gradient(to bottom, rgba(0,0,0,0) 50%, rgba(0,0,0,0.7)), url('image.jpg');">
+                        <div class="plus-icon"><i class="fas fa-plus"></i></div>
+                        <span>Create story</span>
+                    </div>
+                    <div class="story-card"
+                        style="background-image: linear-gradient(to bottom, rgba(0,0,0,0) 50%, rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400');">
+                        <img src="https://i.pravatar.cc/150?u=joe" class="story-user-img">
+                        <span>Joe Root</span>
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-sm rounded-3 mb-4 p-3">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="image.jpg" class="rounded-circle me-2 user-avatar" width="40" height="40">
+                        <button
+                            class="btn btn-light rounded-pill flex-grow-1 text-start text-muted px-3 py-2 bg-gray-hover">What's
+                            on your mind?</button>
+                    </div>
+                    <hr>
+                    <div class="d-flex justify-content-around">
+                        <button class="btn btn-hover-gray flex-grow-1 text-muted fw-bold"><i
+                                class="fas fa-video text-danger me-2"></i>Live</button>
+                        <button class="btn btn-hover-gray flex-grow-1 text-muted fw-bold"><i
+                                class="fas fa-images text-success me-2"></i>Photo</button>
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-sm rounded-3 mb-4">
+                    <div class="p-3 d-flex align-items-center">
+                        <img src="image.jpg" class="rounded-circle me-2 user-avatar" width="40" height="40">
+                        <div>
+                            <h6 class="mb-0">Your Profile</h6>
+                            <small class="text-muted">Just now · <i class="fas fa-globe-americas"></i></small>
+                        </div>
+                    </div>
+                    <div class="px-3 pb-2 fs-6">My new website design is live! What do you think? 🚀🔥</div>
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800" class="img-fluid"
+                        alt="post content">
+                    <div class="p-3">
+                        <div class="d-flex justify-content-between text-muted small border-bottom pb-2 mb-2">
+                            <span><i class="fas fa-thumbs-up text-primary"></i> 542 Likes</span>
+                            <span>24 Comments</span>
+                        </div>
+                        <div class="d-flex">
+                            <button class="btn btn-hover-gray flex-grow-1 text-muted fw-bold"><i
+                                    class="far fa-thumbs-up me-2"></i>Like</button>
+                            <button class="btn btn-hover-gray flex-grow-1 text-muted fw-bold"><i
+                                    class="far fa-comment me-2"></i>Comment</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 d-none d-lg-block sticky-sidebar">
+                <div class="p-2">
+                    <h6 class="text-muted">Birthdays</h6>
+                    <div class="sidebar-item">
+                        <i class="fas fa-gift text-danger me-3 fs-4"></i>
+                        <span class="small"><strong>Sarah Jenkins</strong> and <strong>2 others</strong> have birthdays
+                            today.</span>
+                    </div>
+                    <hr>
+                    <h6 class="text-muted mb-3 d-flex justify-content-between">Contacts <span><i
+                                class="fas fa-video"></i> <i class="fas fa-search ms-2"></i></span></h6>
+                    <div class="sidebar-item"><img src="https://i.pravatar.cc/150?u=1" class="rounded-circle me-3"
+                            width="34"><span>James Smith</span><span class="online-dot"></span></div>
+                    <div class="sidebar-item"><img src="https://i.pravatar.cc/150?u=2" class="rounded-circle me-3"
+                            width="34"><span>Linda Grace</span><span class="online-dot"></span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
